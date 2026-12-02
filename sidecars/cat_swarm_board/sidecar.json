@@ -1,0 +1,26 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "env": {
+    "SWARM_OVERVIEW": "true",
+    "SWARM_GRAPH_TAB": "true",
+    "SWARM_RAW_TAB": "${flag:enable-swarm-raw-tab}"
+  },
+  "restart_policy": "always",
+  "display_name": "Swarm 猫猫军团",
+  "description": "以像素猫猫军团形式实时查看当前对话的原生 /swarm 集群看板、成员状态与蜂巢图谱（协调者戴皇冠，Worker 自动分色摇尾/打呼噜）。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "Swarm 猫猫军团",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Swarm 猫猫军团"
+      }
+    ]
+  }
+}

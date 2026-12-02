@@ -1,0 +1,12 @@
+{
+  "name": "swarm-pixel-cats",
+  "displayName": "Swarm 像素猫猫军团",
+  "version": "1.0.0",
+  "description": "将 Antigravity /swarm 集群面板的像素蜜蜂替换为可爱像素猫猫军团：协调者佩戴金色皇冠，不同 Worker 自动分配专属毛色，干活双帧摇尾轻跳，休眠蜷坐打呼噜（Zzz）。",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "打开 Swarm 猫猫军团面板",
+    "看看当前集群里各个猫猫 Worker 的工作状态",
+    "在猫猫军团面板查看集群消息板与蜂巢图谱"
+  ]
+}
